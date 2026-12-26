@@ -1,0 +1,258 @@
+{
+  "meta": {
+    "version": "3.5.0",
+    "description": "CHEAT ARENA 平衡與視覺數值設定。修改 game_config.json 後，請使用 START_GAME.bat 啟動本機伺服器。",
+    "units": {
+      "fireIntervalMs": "milliseconds",
+      "reloadSeconds": "seconds",
+      "angles": "degrees",
+      "position": "Three.js local units"
+    }
+  },
+  "weapons": {
+    "pistol": {
+      "magazineSize": 15,
+      "damage": 33,
+      "headDamage": 51,
+      "fireIntervalMs": 200,
+      "reloadSeconds": 2.0,
+      "auto": false,
+      "spreadDegrees": 3.5,
+      "recoil": 0.1,
+      "muzzleFlashScale": 1.0,
+      "muzzleFlashDurationSeconds": 0.13
+    },
+    "deagle": {
+      "magazineSize": 7,
+      "damage": 62,
+      "headDamage": 110,
+      "fireIntervalMs": 430,
+      "reloadSeconds": 1.65,
+      "auto": false,
+      "spreadDegrees": 4.9,
+      "recoil": 0.22,
+      "muzzleFlashScale": 1.35,
+      "muzzleFlashDurationSeconds": 0.14
+    },
+    "smg": {
+      "magazineSize": 32,
+      "damage": 15,
+      "headDamage": 34,
+      "fireIntervalMs": 100,
+      "reloadSeconds": 1.55,
+      "auto": true,
+      "spreadDegrees": 4.5,
+      "recoil": 0.075,
+      "muzzleFlashScale": 1.0,
+      "muzzleFlashDurationSeconds": 0.11
+    },
+    "rifle": {
+      "magazineSize": 30,
+      "damage": 24,
+      "headDamage": 48,
+      "fireIntervalMs": 125,
+      "reloadSeconds": 1.75,
+      "auto": true,
+      "spreadDegrees": 2.9,
+      "recoil": 0.105,
+      "muzzleFlashScale": 1.0,
+      "muzzleFlashDurationSeconds": 0.12
+    },
+    "sniper": {
+      "magazineSize": 5,
+      "damage": 70,
+      "headDamage": 118,
+      "fireIntervalMs": 950,
+      "reloadSeconds": 2.1,
+      "auto": false,
+      "spreadDegrees": 1.1,
+      "recoil": 0.25,
+      "muzzleFlashScale": 1.35,
+      "muzzleFlashDurationSeconds": 0.16
+    },
+    "bullpup": {
+      "magazineSize": 30,
+      "damage": 23,
+      "headDamage": 46,
+      "fireIntervalMs": 135,
+      "reloadSeconds": 1.85,
+      "auto": true,
+      "spreadDegrees": 3.1,
+      "recoil": 0.11,
+      "muzzleFlashScale": 1.0,
+      "muzzleFlashDurationSeconds": 0.12
+    }
+  },
+  "aim": {
+    "hipFov": 76,
+    "adsFov": 60,
+    "fovBlendSpeed": 12,
+    "assist": {
+      "baseDegreesByLevel": [
+        0,
+        4.0,
+        6.0,
+        8.5
+      ],
+      "aim2ExtraDegreesByLevel": [
+        0,
+        3.0,
+        5.0,
+        7.0,
+        9.0
+      ],
+      "baseStrengthByLevel": [
+        0,
+        9.0,
+        11.0,
+        13.0
+      ],
+      "aim2ExtraStrengthByLevel": [
+        0,
+        2.2,
+        3.3,
+        4.4,
+        5.5
+      ],
+      "turnDegreesPerSecondByLevel": [
+        0,
+        105,
+        135,
+        170
+      ],
+      "aim2ExtraTurnDegreesPerLevel": 34,
+      "manualInputStrengthMultiplier": 0.92,
+      "targetAcquireMultiplier": 1.12,
+      "targetRetentionMultiplier": 1.55,
+      "targetSwitchHoldMs": 115,
+      "responseMultiplier": 4.0,
+      "maxStepSeconds": 0.05
+    }
+  },
+  "player": {
+    "autoReloadWhenEmpty": true,
+    "emptyMagazineAnimation": "EmptyReload",
+    "normalReloadAnimation": "Reload",
+    "reloadStartsAfterLastShot": true,
+    "movement": {
+      "walkSpeed": 5.5,
+      "sprintSpeed": 8.5,
+      "crouchSpeed": 3.05,
+      "bunnyHopSpeed": 8.5,
+      "slideInitialSpeed": 13.2,
+      "slideDurationSeconds": 0.68,
+      "jumpVelocity": 6.46,
+      "doubleJumpVelocity": 5.48,
+      "gravity": 14,
+      "eyeHeightStanding": 1.65,
+      "eyeHeightCrouched": 1.2,
+      "eyeHeightBlendSpeed": 13
+    }
+  },
+  "npc": {
+    "rankThresholds": [
+      0,
+      300,
+      650,
+      1100
+    ],
+    "roleBaseSpeedMetersPerSecond": {
+      "assault": 4.62,
+      "sniper": 3.42,
+      "default": 4.02
+    },
+    "accuracyBase": {
+      "red": 0.375,
+      "blue": 0.345
+    },
+    "accuracyRandomBonus": 0.11,
+    "accuracyMinimum": 0.3,
+    "accuracyMaximum": 0.8,
+    "pistolFireIntervalSeconds": 0.5,
+    "pistolFireIntervalJitterSeconds": 0.18,
+    "tiers": [
+      {
+        "reactionDelaySeconds": 0.68,
+        "reactionJitterSeconds": 0.16,
+        "reactionMinimumSeconds": 0.2,
+        "fireCooldownMinimumSeconds": 0.45,
+        "fireCooldownJitterSeconds": 0.65,
+        "speedMultiplier": 1.0,
+        "accuracyBonus": 0.0,
+        "reloadMultiplier": 1.0,
+        "fireIntervalMultiplier": 1.0
+      },
+      {
+        "reactionDelaySeconds": 0.58,
+        "reactionJitterSeconds": 0.16,
+        "reactionMinimumSeconds": 0.2,
+        "fireCooldownMinimumSeconds": 0.54,
+        "fireCooldownJitterSeconds": 0.65,
+        "speedMultiplier": 1.03,
+        "accuracyBonus": 0.055,
+        "reloadMultiplier": 0.97,
+        "fireIntervalMultiplier": 0.97
+      },
+      {
+        "reactionDelaySeconds": 0.48,
+        "reactionJitterSeconds": 0.16,
+        "reactionMinimumSeconds": 0.2,
+        "fireCooldownMinimumSeconds": 0.63,
+        "fireCooldownJitterSeconds": 0.65,
+        "speedMultiplier": 1.06,
+        "accuracyBonus": 0.11,
+        "reloadMultiplier": 0.94,
+        "fireIntervalMultiplier": 0.94
+      },
+      {
+        "reactionDelaySeconds": 0.38,
+        "reactionJitterSeconds": 0.16,
+        "reactionMinimumSeconds": 0.2,
+        "fireCooldownMinimumSeconds": 0.72,
+        "fireCooldownJitterSeconds": 0.65,
+        "speedMultiplier": 1.09,
+        "accuracyBonus": 0.165,
+        "reloadMultiplier": 0.91,
+        "fireIntervalMultiplier": 0.91
+      }
+    ]
+  },
+  "viewmodel": {
+    "pistolScale": 1.451,
+    "pistolRotationDegrees": {
+      "x": 2.5,
+      "y": 181.4,
+      "z": 0
+    },
+    "pistolPosition": {
+      "x": 0.0205,
+      "y": -2.262,
+      "z": 0.53
+    },
+    "muzzleFlashOffset": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "muzzleForwardNudge": 0.012,
+    "muzzleDebugLineLength": 0.95,
+    "muzzleSourceMeshName": "FP_V16_Barrel_Chamber_Hood",
+    "muzzleAnchorBoneName": "槍身",
+    "muzzleForwardAxis": {
+      "x": 0,
+      "y": 1,
+      "z": 0
+    },
+    "muzzleForwardAxisSpace": "sourceMeshLocal"
+  },
+  "skillTree": {
+    "hexRadius": 74,
+    "tileScale": 1.0,
+    "guideRings": 4,
+    "spacingScale": 1.025
+  },
+  "responsive": {
+    "enableFluidLayout": true,
+    "mobileTouchControls": false
+  }
+}
